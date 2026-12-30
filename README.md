@@ -38,35 +38,9 @@
 
 ## 2. System Architecture
 
-```mermaid
-flowchart TD
-    subgraph MAIN1 ["branch: main1 (Docs Hub)"]
-        R["README.md + assets/"]
-    end
-
-    subgraph MAIN2 ["branch: main2 (Database & Mini-Game)"]
-        DBMS["DBMS_PYTHON/
-dbms-python-project.py (492L)
-MySQL + CSV CLI"]
-        HC["HAND_CRICKET/
-mini_hand_cricket.py (192L)"]
-    end
-
-    subgraph MAIN3 ["branch: main3 (Sockets, IoT Sim & Games)"]
-        ETD["ELECTRIC_THEFT_DETECT/
-main_hub.py -> sub_hub.py -> app_hub.py
-+ SOUND/*.mp3"]
-        TTT_O["TIC_TAC_TOE_ONLINE/
-server.PY <-> client_1.PY / client_2.PY
-+ TIC_COMMON_CLIENT/"]
-        TTT["TIC_TAC_TOE/
-tick_tack_toe.py (164L)"]
-        SNK["SNAKE_GAME/
-snake.py -> snake_ver_2.py -> snake_ver_3.py"]
-    end
-
-    R --> MAIN2 & MAIN3
-```
+<p align="center">
+  <img src="./assets/system_architecture.svg" alt="PYTHON_WORK Branch and Project Architecture" width="100%" />
+</p>
 
 ---
 
@@ -139,18 +113,9 @@ PYTHON_WORK/
 
 ## 6. Socket Communication Flow Diagrams
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant Main as main_hub.py (Feeder)
-    participant Sub as sub_hub.py (Consumer)
-    participant App as app_hub.py (Monitor)
-
-    Main->>App: Send generated power reading (TCP)
-    Sub->>App: Send consumed power reading (TCP)
-    App->>App: Compare delta & timestamp via Pandas
-    App-->>App: Trigger SOUND/THEFT_SOUND.mp3 if anomaly detected
-```
+<p align="center">
+  <img src="./assets/socket_sequence.svg" alt="Electric Theft Detection TCP Socket Flow" width="100%" />
+</p>
 
 ---
 
