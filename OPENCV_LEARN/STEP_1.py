@@ -1,5 +1,9 @@
 import cv2 as cv
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 
 # resize frame
 def resize(Frame,scale):
@@ -11,14 +15,14 @@ def resize(Frame,scale):
 
 
 # reading images
-img = cv.imread(r'/home/loki/Pictures/wallpaper/black_lake.jpg')
+img = cv.imread(os.path.join(BASE, "image_videos_used", "black_lake.jpg"))
 r_img = resize(img,0.15)
 cv.imshow('black_lake',r_img)
 cv.waitKey(0)
 
 
 # reading video
-capture = cv.VideoCapture(r'/home/loki/Pictures/wallpaper/zenitsu.mp4')
+capture = cv.VideoCapture(os.path.join(BASE, "image_videos_used", "zenitsu.mp4"))
 while True:
     isTrue, Frame = capture.read()
     r_frame = resize(Frame,0.75)
@@ -29,5 +33,5 @@ while True:
         break
 
 
-capture.realese()
+capture.release()
 cv.destroyAllWindows()

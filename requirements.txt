@@ -1,0 +1,9 @@
+# OpenCV lessons & Arrow Direction Detector
+opencv-python
+numpy
+matplotlib
+pygame
+
+# DBMS_PYTHON & ELECTRIC_THEFT_DETECT
+mysql-connector-python
+pandas

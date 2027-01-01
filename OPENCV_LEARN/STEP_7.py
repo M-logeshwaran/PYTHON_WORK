@@ -1,6 +1,10 @@
 import cv2 as cv
 import matplotlib.pyplot as plt
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 def resize(Frame,scale):
     width = int(Frame.shape[1]*scale)
     height = int(Frame.shape[0]*scale)
@@ -8,7 +12,7 @@ def resize(Frame,scale):
     return cv.resize(Frame,dimension,interpolation=cv.INTER_AREA)
 
 # reading image
-img = cv.imread(r'C:\Users\Admin\OneDrive\Pictures\spiderman.png')
+img = cv.imread(os.path.join(BASE, "image_videos_used", "wallpaperflare.com_wallpaper.jpg"))
 img = resize(img,0.4)
 cv.imshow("original_img",img)
 plt.imshow(cv.cvtColor(img,cv.COLOR_BGR2RGB))  # it show img in RGB format

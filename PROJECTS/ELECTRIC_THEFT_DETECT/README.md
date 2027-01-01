@@ -18,7 +18,7 @@ Simulates a **3-node electrical grid monitor** over **TCP port `6000`**: a centr
 | :--- | :---: | :--- |
 | `main_hub.py` | ~74 | TCP server bound to `0.0.0.0:6000` (`main_hub` class) generating grid voltage readings. |
 | `sub_hub.py` | ~54 | Substation client connecting to `<server_ip>:6000` reporting received voltage & line status. |
-| `app_hub.py` | ~99 | Monitoring app connecting to `<server_ip>:6000`, logging **`THEFT`** & **`WIRE`** tables to MySQL (`database="loki"`), formatting with `pandas`, and triggering MP3 alarms. |
+| `app_hub.py` | ~99 | Monitoring app connecting to `<server_ip>:6000`, logging **`THEFT`** & **`WIRE`** tables to MySQL (configured via `MYSQL_HOST`, `MYSQL_USER`, `MYSQL_PASSWORD`, `MYSQL_DATABASE`), formatting with `pandas`, and triggering MP3 alarms. |
 | [`SOUND/`](./SOUND/README.md) | 2 MP3s | `THEFT_SOUND.mp3` & `Wire.mp3` alert audio files. |
 
 ---
@@ -38,9 +38,11 @@ python sub_hub.py
 python app_hub.py
 ```
 
----
+## 🔧 Environment Variables (`app_hub.py`)
 
-## 🚨 Things to Update Before Running on Your PC
-
-- **Audio paths in `app_hub.py`:** Replace `C:\Users\Admin\OneDrive\Pictures\THEFT_SOUND.mp3` and `Wire.mp3` with `./SOUND/THEFT_SOUND.mp3` and `./SOUND/Wire.mp3`.
-- **MySQL settings in `app_hub.py`:** Update `user="root"`, `passwd="root123"`, and `database="loki"` to match your local MySQL setup (or load from environment variables).
+```bash
+export MYSQL_HOST=localhost
+export MYSQL_USER=root
+export MYSQL_PASSWORD=your_password_here
+export MYSQL_DATABASE=loki
+```

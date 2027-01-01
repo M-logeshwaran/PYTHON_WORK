@@ -1,5 +1,9 @@
 import cv2 as cv
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 
 def resize(Frame, scale):
     width = int(Frame.shape[1] * scale)
@@ -8,7 +12,7 @@ def resize(Frame, scale):
     return cv.resize(Frame, dimension, interpolation=cv.INTER_AREA)
 
 
-img = cv.imread(r"/home/loki/Pictures/wallpaper/wallpaperflare.com_wallpaper.jpg")
+img = cv.imread(os.path.join(BASE, "image_videos_used", "wallpaperflare.com_wallpaper.jpg"))
 re_img = resize(img , 0.40)
 if img is None:
     print("image not found !")

@@ -11,7 +11,7 @@ Classic schoolyard **Hand Cricket (`0–6`)** played in the terminal against a r
 | File | Lines | Purpose |
 | :--- | :---: | :--- |
 | `mini_hand_cricket.py` | ~192 | Full game source with toss choice (`BAT` or `BOWL`), `h_1st()`, `r_1st()`, `h_bat()`, and `h_bowl()` innings loops. |
-| `hand_cricket_(op).py` | ~101 | Saved sample gameplay output showing a complete match transcript. |
+| `hand_cricket_(op).txt` | ~101 | Saved sample gameplay output showing a complete match transcript. |
 
 ---
 

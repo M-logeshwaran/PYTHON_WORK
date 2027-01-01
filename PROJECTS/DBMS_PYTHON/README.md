@@ -11,7 +11,7 @@ A menu-driven Python command-line wrapper around **MySQL** that lets beginners b
 | File | Size | Purpose |
 | :--- | :---: | :--- |
 | `dbms-python-project.py` | ~16 KB | Main interactive DBMS CLI script (`showdatabases`, `showtables`, `usedata`, `desc`, `display`, etc.). |
-| `dbms-python-project_(out_put).py` | ~30 KB | Reference copy / sample output capture showing full interactive session flow. |
+| `dbms-python-project_(out_put).txt` | ~30 KB | Reference copy / sample output capture showing full interactive session flow. |
 
 ---
 

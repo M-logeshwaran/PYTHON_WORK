@@ -2,6 +2,10 @@
 import cv2 as cv
 import numpy as np
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 def resize(Frame, scale):
     width = int(Frame.shape[1] * scale)
     height = int(Frame.shape[0] * scale)
@@ -29,13 +33,13 @@ def recolor1 (r_img):
     return r_img
 
 
-img = cv.imread(r"/home/loki/Pictures/wallpaper/wallpaperflare.com_wallpaper.jpg")
+img = cv.imread(os.path.join(BASE, "image_videos_used", "wallpaperflare.com_wallpaper.jpg"))
 r_img = resize(img, 0.40)
 k = 1
 r_cimg=recolor(r_img,k)
 
 
-capture = cv.VideoCapture(r"/home/loki/Pictures/wallpaper/zenitsu.mp4")
+capture = cv.VideoCapture(os.path.join(BASE, "image_videos_used", "zenitsu.mp4"))
 while(True):
     isTrue,Frame = capture.read()
     r_cframe = recolor1(Frame)

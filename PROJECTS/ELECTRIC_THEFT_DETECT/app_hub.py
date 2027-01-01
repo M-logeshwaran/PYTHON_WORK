@@ -4,6 +4,10 @@ import pandas as pd
 from datetime import datetime
 import pygame
 import mysql.connector as msql
+
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
  
 app_hub = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
@@ -16,13 +20,18 @@ except Exception as e:
     print("[App] Connection error:", e)
     exit()
 
-ms = msql.connect(host="localhost",user="root",passwd="root123",database="loki")
+ms = msql.connect(
+    host=os.environ.get("MYSQL_HOST", "localhost"),
+    user=os.environ.get("MYSQL_USER", "root"),
+    passwd=os.environ.get("MYSQL_PASSWORD", ""),
+    database=os.environ.get("MYSQL_DATABASE", "loki"),
+)
 mc = ms.cursor()
 mc.execute("create table THEFT(INCOMING_VOLT varchar(20),RECIEVED_VOLT varchar(20),THEFTED_VOLT varchar(20),ADDRESS_OF_SUB_HUB varchar(20),DATE varchar(20), TIME varchar(20))")
 mc.execute("create table WIRE(REPORT_FROM_SUB_HUB varchar(20),STATUS varchar(20),DATE varchar(20), TIME varchar(20))")
 pygame.mixer.init()
-theft_sound = pygame.mixer.Sound(r"C:\Users\Admin\OneDrive\Pictures\THEFT_SOUND.mp3")
-cut_sound = pygame.mixer.Sound(r"C:\Users\Admin\OneDrive\Pictures\Wire.mp3")
+theft_sound = pygame.mixer.Sound(os.path.join(BASE, "SOUND", "THEFT_SOUND.mp3"))
+cut_sound = pygame.mixer.Sound(os.path.join(BASE, "SOUND", "Wire.mp3"))
 
 l1, l2, l3, l4, l5, l6 = [], [], [], [], [], []
 

@@ -27,13 +27,11 @@ Hands-on beginner track imported from `PYTHON_OPENCV` (`BASICS` branch). Each sc
 
 ---
 
-## 🚨 Quick Fixes Before Running
-
-- **Update sample file paths:** `STEP_1–8.py` currently reference personal Linux/Windows paths (`/home/loki/Pictures/...` or `C:\Users\Admin\OneDrive\Pictures\...`). Point them to `./image_videos_used/black_lake.jpg`, `./image_videos_used/wallpaperflare.com_wallpaper.jpg`, or `./image_videos_used/zenitsu.mp4`!
-- **Tiny typo in `STEP_1.py` line 32:** `capture.realese()` → change to `capture.release()`.
-- **Minor note in `STEP_7.py` line 22:** `lsv_img` currently calls `cv.COLOR_BGR2HSV` (same as line 26) — change to `cv.COLOR_BGR2HLS` if you want to compare HLS vs HSV.
+## 🚀 How to Run
 
 ```bash
-pip install opencv-python numpy matplotlib pygame
+pip install -r ../requirements.txt
 python STEP_2.py    # Works immediately with zero external media files!
 ```
+
+> **Note:** Scripts load media relative to `OPENCV_LEARN/image_videos_used/` automatically. `STEP_5.py` and `STEP_6.py` play `audio1.mp3` only if present.

@@ -3,6 +3,10 @@ import time
 import numpy as py
 import pygame
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 def rotate(Frame):     # 2nd method to rotate Frame by only (90,270,180) angle both clock & anti_clock wise , advantage no edge croped
     rotate_img = cv.rotate(Frame,cv.ROTATE_90_COUNTERCLOCKWISE)
     return rotate_img
@@ -22,11 +26,13 @@ def recolor(Frame):
     Frame[:] += 70
     return Frame
 
-pygame.mixer.init()
-pygame.mixer.music.load(r"C:\Users\Admin\OneDrive\Pictures\audio1.mp3")
-pygame.mixer.music.play()
+audio_path = os.path.join(BASE, "image_videos_used", "audio1.mp3")
+if os.path.exists(audio_path):
+    pygame.mixer.init()
+    pygame.mixer.music.load(audio_path)
+    pygame.mixer.music.play()
 
-capture = cv.VideoCapture(r"C:\Users\Admin\OneDrive\Pictures\garp.mp4")
+capture = cv.VideoCapture(os.path.join(BASE, "image_videos_used", "zenitsu.mp4"))
 
 while(capture.isOpened()):
     time.sleep(0)

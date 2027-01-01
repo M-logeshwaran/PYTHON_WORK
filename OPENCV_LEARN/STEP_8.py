@@ -4,6 +4,10 @@ import pygame
 import numpy as py
 import matplotlib.pyplot as plt
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 # resize frame
 def resize(Frame,scale):
     width = int(Frame.shape[1]*scale)
@@ -14,7 +18,7 @@ def resize(Frame,scale):
 
 
 # reading images
-img = cv.imread(r'C:\Users\Admin\OneDrive\Pictures\spiderman.png')
+img = cv.imread(os.path.join(BASE, "image_videos_used", "wallpaperflare.com_wallpaper.jpg"))
 r_img = resize(img,0.5)
 cv.imshow('black_lake',r_img)
 

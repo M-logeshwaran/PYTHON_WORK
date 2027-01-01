@@ -10,7 +10,7 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-8%20Steps%20%2B%201%20Project-4ade80?style=for-the-badge&logo=opencv&logoColor=white)](./OPENCV_LEARN/README.md)
 [![Projects](https://img.shields.io/badge/Projects-7%20Runnable%20Apps-facc15?style=for-the-badge)](./PROJECTS/README.md)
 
-[Quick Start](#-quick-start) • [What's Combined](#-what-was-combined) • [Architecture](#-architecture--visual-guides) • [Repository Map](#-repository-map) • [Improve & Extend](#-how-to-use--improve-it-for-yourself)
+[Quick Start](#-quick-start) • [Architecture](#-architecture--visual-guides) • [Repository Map](#-repository-map) • [Improve & Extend](#-how-to-use--improve-it-for-yourself)
 
 </div>
 
@@ -51,30 +51,10 @@ python PROJECTS/TIC_TAC_TOE/tick_tack_toe.py
 <summary><b>Install optional libraries for OpenCV, DBMS & Electric Theft Detect</b></summary>
 
 ```bash
-# OpenCV lessons + Arrow Direction Detector:
-pip install opencv-python numpy matplotlib pygame
-
-# MySQL DBMS manager & Electric Theft Detector logging:
-pip install mysql-connector-python pandas pygame
+# Install all optional dependencies at once:
+pip install -r requirements.txt
 ```
 </details>
-
----
-
-## 🌟 What Was Combined
-
-Previously scattered across **5 separate branches** in two repositories, everything now lives together on **`PYTHON_WORK` (`main1`)**:
-
-<img src="./assets/pyhub_map.svg" alt="Combined PYTHON_WORK Structure" width="100%" />
-
-| Source Repo & Branch | New Location in `PYTHON_WORK` (`main1`) |
-| :--- | :--- |
-| `PYTHON_WORK` (`main2`) | [`PROJECTS/DBMS_PYTHON/`](./PROJECTS/DBMS_PYTHON/README.md), [`PROJECTS/HAND_CRICKET/`](./PROJECTS/HAND_CRICKET/README.md) |
-| `PYTHON_WORK` (`main3`) | [`PROJECTS/ELECTRIC_THEFT_DETECT/`](./PROJECTS/ELECTRIC_THEFT_DETECT/README.md), [`PROJECTS/SNAKE_GAME/`](./PROJECTS/SNAKE_GAME/README.md), [`PROJECTS/TIC_TAC_TOE/`](./PROJECTS/TIC_TAC_TOE/README.md), [`PROJECTS/TIC_TAC_TOE_ONLINE/`](./PROJECTS/TIC_TAC_TOE_ONLINE/README.md) |
-| `PYTHON_OPENCV` (`PROJ`) | [`PROJECTS/OPENCV_PROJECT/`](./PROJECTS/OPENCV_PROJECT/README.md) |
-| `PYTHON_OPENCV` (`BASICS`) | [`OPENCV_LEARN/`](./OPENCV_LEARN/README.md) (`STEP_1.py`–`STEP_8.py` + `image_videos_used/`) |
-
-*(Original source branches `main2`, `main3`, and repo `PYTHON_OPENCV` were left intact as backups.)*
 
 ---
 
@@ -113,7 +93,10 @@ PYTHON_WORK/  (branch: main1)
 
 ## 🔧 How to Use & Improve It for Yourself
 
-- **Fix hardcoded media/audio paths:** Several learning scripts (`STEP_1–8.py`, `app_hub.py`) point to local Windows/Linux paths. Replace them with relative paths pointing to `OPENCV_LEARN/image_videos_used/` and `PROJECTS/ELECTRIC_THEFT_DETECT/SOUND/`.
-- **Upgrade credentials:** Move MySQL passwords (`root`/`root123` in `app_hub.py`) into environment variables (e.g., `os.environ.get("MYSQL_PASSWORD")`).
+- **Database credentials:** `app_hub.py` reads `MYSQL_HOST`, `MYSQL_USER`, `MYSQL_PASSWORD`, and `MYSQL_DATABASE` from environment variables.
 - **Level up the games:** Add curses/Pygame GUIs, scoreboards, or AI minimax opponents on top of `SNAKE_GAME`, `HAND_CRICKET`, and `TIC_TAC_TOE`.
 - **Extend the Arrow Detector:** Feed `DirectionArrow()` output from `proj_1.py` into a robot/game controller over serial or ROS 2 topics!
+
+---
+
+Released under the [MIT License](./LICENSE).

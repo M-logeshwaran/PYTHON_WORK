@@ -3,6 +3,10 @@ import time
 import numpy as py
 import pygame
 
+import os
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+
 # Translate Frame
 def trans(Frame,x,y):
     m = py.float32([[1,0,x],[0,1,y]])
@@ -24,11 +28,13 @@ def recolor(Frame):
     Frame[:] += 30
     return Frame
 
-pygame.mixer.init()
-pygame.mixer.music.load(r"C:\Users\Admin\OneDrive\Pictures\audio1.mp3")
-pygame.mixer.music.play()
+audio_path = os.path.join(BASE, "image_videos_used", "audio1.mp3")
+if os.path.exists(audio_path):
+    pygame.mixer.init()
+    pygame.mixer.music.load(audio_path)
+    pygame.mixer.music.play()
 
-capture = cv.VideoCapture(r"C:\Users\Admin\OneDrive\Pictures\garp.mp4")
+capture = cv.VideoCapture(os.path.join(BASE, "image_videos_used", "zenitsu.mp4"))
 
 while(capture.isOpened()):
     time.sleep(0)

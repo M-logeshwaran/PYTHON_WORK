@@ -10,4 +10,3 @@ MP3 sound clips triggered by `pygame.mixer` inside [`../app_hub.py`](../README.m
 | `Wire.mp3` | ~62.3 KB | Wire tamper / fault report received from `sub_hub.py` |
 | `nothing` | 1 byte | Legacy empty placeholder file |
 
-*(Tip: Point `app_hub.py` at `"SOUND/THEFT_SOUND.mp3"` and `"SOUND/Wire.mp3"` instead of absolute Windows paths so alarms work on any PC!)*
