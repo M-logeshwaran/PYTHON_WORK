@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="PYTHON_WORK combined Python and OpenCV hero banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07101f"/>
+      <stop offset="52%" stop-color="#101c33"/>
+      <stop offset="100%" stop-color="#1b1a0c"/>
+    </linearGradient>
+    <linearGradient id="pyG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" opacity="0.32"/>
+    </pattern>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="330" rx="20" fill="url(#bg)" stroke="#334155" stroke-width="1.3"/>
+  <rect width="1200" height="330" rx="20" fill="url(#g)"/>
+
+  <!-- Top badge -->
+  <rect x="60" y="46" width="290" height="28" rx="14" fill="#0d1b30" stroke="#38bdf8" stroke-width="1"/>
+  <circle cx="78" cy="60" r="5" fill="#facc15">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="92" y="64" class="c" font-size="11.5" fill="#fde68a">PYTHON_WORK + PYTHON_OPENCV</text>
+
+  <text x="60" y="136" class="t" font-size="56" font-weight="800" fill="url(#pyG)" letter-spacing="1.5">PYTHON_WORK</text>
+  <text x="60" y="176" class="t" font-size="20" fill="#e2e8f0" font-weight="500">All Python apps, socket games, DBMS tools &amp; OpenCV lessons in one branch</text>
+  <text x="60" y="208" class="t" font-size="14.5" fill="#94a3b8">CLI games • TCP sockets • MySQL DBMS • Electric theft monitor • 8-step OpenCV + live arrow detector</text>
+
+  <g transform="translate(60, 244)">
+    <rect width="200" height="44" rx="10" fill="#0d2236" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="16" y="20" class="t" font-size="13.5" font-weight="700" fill="#e0f2fe">PROJECTS/</text>
+    <text x="16" y="35" class="c" font-size="10.5" fill="#7dd3fc">7 runnable apps</text>
+
+    <rect x="216" width="212" height="44" rx="10" fill="#172414" stroke="#4ade80" stroke-width="1.3"/>
+    <text x="232" y="20" class="t" font-size="13.5" font-weight="700" fill="#dcfce7">OPENCV_LEARN/</text>
+    <text x="232" y="35" class="c" font-size="10.5" fill="#86efac">STEP_1 → STEP_8</text>
+
+    <rect x="444" width="174" height="44" rx="10" fill="#26200b" stroke="#facc15" stroke-width="1.3"/>
+    <text x="460" y="20" class="t" font-size="13.5" font-weight="700" fill="#fef9c3">Unified Branch</text>
+    <text x="460" y="35" class="c" font-size="10.5" fill="#fde047">branch: main1</text>
+  </g>
+
+  <!-- Right animated code + vision card -->
+  <g transform="translate(815, 58)">
+    <rect width="328" height="214" rx="14" fill="#091321" stroke="#38bdf8" stroke-width="1.3"/>
+    <rect x="14" y="14" width="300" height="22" rx="6" fill="#132238"/>
+    <circle cx="28" cy="25" r="4" fill="#f43f5e"/>
+    <circle cx="42" cy="25" r="4" fill="#facc15"/>
+    <circle cx="56" cy="25" r="4" fill="#4ade80"/>
+    <text x="195" y="29" class="c" font-size="10" fill="#7dd3fc">cv2 + socket</text>
+
+    <text x="20" y="64" class="c" font-size="11.5" fill="#7dd3fc">import</text>
+    <text x="72" y="64" class="c" font-size="11.5" fill="#f8fafc">cv2, socket, random</text>
+    <text x="20" y="88" class="c" font-size="11.5" fill="#fde047">PROJECTS/</text>
+    <text x="20" y="108" class="c" font-size="10.5" fill="#94a3b8">├─ DBMS_PYTHON • HAND_CRICKET</text>
+    <text x="20" y="126" class="c" font-size="10.5" fill="#94a3b8">├─ SNAKE_GAME • TIC_TAC_TOE</text>
+    <text x="20" y="144" class="c" font-size="10.5" fill="#94a3b8">├─ ELECTRIC_THEFT • ONLINE TTT</text>
+    <text x="20" y="162" class="c" font-size="10.5" fill="#94a3b8">└─ OPENCV_PROJECT (proj_1.py)</text>
+
+    <!-- Animated scanning bar -->
+    <rect x="20" y="182" width="288" height="14" rx="4" fill="#132238"/>
+    <rect x="20" y="182" width="84" height="14" rx="4" fill="#4ade80" opacity="0.85">
+      <animate attributeName="x" values="20;224;20" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

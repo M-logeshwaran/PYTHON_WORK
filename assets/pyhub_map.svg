@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 270" width="1160" height="270" role="img" aria-label="Unified PYTHON_WORK repository folder map">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="270" rx="16" fill="#09111f" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="30" y="36" class="t" font-size="19" font-weight="700" fill="#f1f5f9">Combined Repository Structure (PYTHON_WORK • main1)</text>
+
+  <!-- Animated connectors -->
+  <path d="M580,74 L330,118" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 5"/>
+  <path d="M580,74 L860,118" stroke="#4ade80" stroke-width="2.2" stroke-dasharray="5 5"/>
+  <circle r="4.5" fill="#7dd3fc"><animateMotion dur="2s" repeatCount="indefinite" path="M580,74 L330,118"/></circle>
+  <circle r="4.5" fill="#86efac"><animateMotion dur="2s" begin="0.5s" repeatCount="indefinite" path="M580,74 L860,118"/></circle>
+
+  <!-- Root node -->
+  <rect x="440" y="48" width="280" height="36" rx="10" fill="#1e293b" stroke="#facc15" stroke-width="1.4"/>
+  <text x="580" y="71" text-anchor="middle" class="c" font-size="13" font-weight="700" fill="#fef08a">PYTHON_WORK/ (main1)</text>
+
+  <!-- Left box: PROJECTS -->
+  <rect x="30" y="118" width="600" height="128" rx="14" fill="#0c1d30" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="50" y="144" class="c" font-size="12" font-weight="700" fill="#7dd3fc">PROJECTS/ — 7 Complete Apps (from main2, main3 &amp; PROJ)</text>
+  <text x="50" y="170" class="c" font-size="11.5" fill="#e2e8f0">• DBMS_PYTHON/             → Interactive MySQL CLI Manager</text>
+  <text x="50" y="189" class="c" font-size="11.5" fill="#e2e8f0">• HAND_CRICKET/            → CLI Hand Cricket Game</text>
+  <text x="50" y="208" class="c" font-size="11.5" fill="#e2e8f0">• ELECTRIC_THEFT_DETECT/   → Socket Power Monitor + Alarm</text>
+  <text x="50" y="227" class="c" font-size="11.5" fill="#e2e8f0">• SNAKE_GAME/ • TIC_TAC_TOE/ • TIC_TAC_TOE_ONLINE/ • OPENCV_PROJECT/</text>
+
+  <!-- Right box: OPENCV_LEARN -->
+  <rect x="660" y="118" width="470" height="128" rx="14" fill="#102218" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="680" y="144" class="c" font-size="12" font-weight="700" fill="#86efac">OPENCV_LEARN/ — 8-Step Track (from BASICS)</text>
+  <text x="680" y="170" class="c" font-size="11.5" fill="#e2e8f0">• STEP_1.py .. STEP_4.py   → I/O, Draw, Mask, Canny</text>
+  <text x="680" y="189" class="c" font-size="11.5" fill="#e2e8f0">• STEP_5.py .. STEP_8.py   → Rotate, Shift, Color, Contours</text>
+  <text x="680" y="208" class="c" font-size="11.5" fill="#e2e8f0">• image_videos_used/       → Sample .jpg &amp; .mp4 media</text>
+  <text x="680" y="227" class="c" font-size="11" fill="#86efac">Leads straight into PROJECTS/OPENCV_PROJECT/proj_1.py</text>
+</svg>

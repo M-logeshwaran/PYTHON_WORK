@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 220" width="1160" height="220" role="img" aria-label="OpenCV 8-step learning roadmap leading to arrow detector project">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', system-ui, sans-serif; }
+      .c { font-family: 'Cascadia Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1160" height="220" rx="16" fill="#091318" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" class="t" font-size="18" font-weight="700" fill="#dcfce7">OpenCV Learning Path: STEP_1 → STEP_8 → Live Arrow Detector</text>
+
+  <line x1="70" y1="118" x2="1090" y2="118" stroke="#14532d" stroke-width="3.5"/>
+  <circle cy="118" r="6" fill="#4ade80"><animate attributeName="cx" values="70;1090" dur="5s" repeatCount="indefinite"/></circle>
+
+  <g transform="translate(22, 68)" font-family="Cascadia Code, Consolas, monospace">
+    <rect width="108" height="96" rx="10" fill="#102218" stroke="#4ade80"/><text x="12" y="28" font-size="11" fill="#86efac" font-weight="700">STEP 1</text><text x="12" y="54" font-size="10.5" fill="#fff">Read &amp;</text><text x="12" y="70" font-size="10.5" fill="#fff">Resize</text>
+    <g transform="translate(120,0)"><rect width="108" height="96" rx="10" fill="#102218" stroke="#4ade80"/><text x="12" y="28" font-size="11" fill="#86efac" font-weight="700">STEP 2</text><text x="12" y="54" font-size="10.5" fill="#fff">Shapes &amp;</text><text x="12" y="70" font-size="10.5" fill="#fff">Text</text></g>
+    <g transform="translate(240,0)"><rect width="108" height="96" rx="10" fill="#102218" stroke="#4ade80"/><text x="12" y="28" font-size="11" fill="#86efac" font-weight="700">STEP 3</text><text x="12" y="54" font-size="10.5" fill="#fff">NumPy</text><text x="12" y="70" font-size="10.5" fill="#fff">Recolor</text></g>
+    <g transform="translate(360,0)"><rect width="108" height="96" rx="10" fill="#0d2233" stroke="#38bdf8"/><text x="12" y="28" font-size="11" fill="#7dd3fc" font-weight="700">STEP 4</text><text x="12" y="54" font-size="10.5" fill="#fff">Blur, Canny</text><text x="12" y="70" font-size="10.5" fill="#fff">&amp; Dilate</text></g>
+    <g transform="translate(480,0)"><rect width="108" height="96" rx="10" fill="#0d2233" stroke="#38bdf8"/><text x="12" y="28" font-size="11" fill="#7dd3fc" font-weight="700">STEP 5</text><text x="12" y="54" font-size="10.5" fill="#fff">Rotate</text><text x="12" y="70" font-size="10.5" fill="#fff">Video</text></g>
+    <g transform="translate(600,0)"><rect width="108" height="96" rx="10" fill="#0d2233" stroke="#38bdf8"/><text x="12" y="28" font-size="11" fill="#7dd3fc" font-weight="700">STEP 6</text><text x="12" y="54" font-size="10.5" fill="#fff">Translate</text><text x="12" y="70" font-size="10.5" fill="#fff">Affine</text></g>
+    <g transform="translate(720,0)"><rect width="108" height="96" rx="10" fill="#1e1b33" stroke="#a78bfa"/><text x="12" y="28" font-size="11" fill="#c4b5fd" font-weight="700">STEP 7</text><text x="12" y="54" font-size="10.5" fill="#fff">Color</text><text x="12" y="70" font-size="10.5" fill="#fff">Spaces</text></g>
+    <g transform="translate(840,0)"><rect width="108" height="96" rx="10" fill="#1e1b33" stroke="#a78bfa"/><text x="12" y="28" font-size="11" fill="#c4b5fd" font-weight="700">STEP 8</text><text x="12" y="54" font-size="10.5" fill="#fff">Find</text><text x="12" y="70" font-size="10.5" fill="#fff">Contours</text></g>
+    <g transform="translate(960,0)"><rect width="152" height="96" rx="10" fill="#261f0b" stroke="#facc15" stroke-width="1.8"/><text x="14" y="28" font-size="11" fill="#fde047" font-weight="700">PROJECT</text><text x="14" y="54" font-size="11.5" fill="#fff" font-weight="700">proj_1.py</text><text x="14" y="72" font-size="10" fill="#fef08a">Arrow Detector</text></g>
+  </g>
+
+  <text x="28" y="194" class="c" font-size="11" fill="#94a3b8">Every step builds the exact OpenCV skills combined inside PROJECTS/OPENCV_PROJECT/proj_1.py (webcam LEFT/RIGHT/UP/DOWN).</text>
+</svg>
